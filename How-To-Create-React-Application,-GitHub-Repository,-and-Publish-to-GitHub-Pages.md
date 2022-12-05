@@ -12,11 +12,15 @@
 
 1. In a terminal, create a React application using create-react-app:
 
-    `npx create-react-app "games-cards-guessing"`
+    ```
+    npx create-react-app "games-cards-guessing"
+    ```
 
 2. Navigate to the newly created React app project directory:
 
-    `cd "games-cards-guessing"`
+    ````
+    cd "games-cards-guessing"
+    ````
 
 ***
 
@@ -50,7 +54,9 @@
 
 1. In the terminal, initialize Git with the following command:
 
+    ```
     git init
+    ```
 
 2. Next, we'll commit our code and push it to our branch on GitHub using the commands we copied earlier. Note: we are not including the commands to create the README file:
 
@@ -63,15 +69,21 @@
 
 3. Add the GitHub Pages dependency package:
 
-    `npm install gh-pages --save-dev`
+    ```
+    npm install gh-pages --save-dev
+    ```
 
 4. It's probably a good time to start using our IDE. If you are using VS Code, enter the following command:
 
-    `vscode .`
+    ```
+    vscode .
+    ```
 
 5. Next, we need to configure the `package.json` file. Open the file and add a `homepage` property like:
 
-    `"homepage": "http://{github-username}.github.io/{repo-name}"`
+    ```
+    "homepage": "http://{github-username}.github.io/{repo-name}"
+    ```
 
 6. Add `predeploy` and `deploy` properties within the `scripts` property:
 
@@ -98,7 +110,9 @@
 
 1. To deploy our React app, run:
 
-    `npm run deploy`
+    ```
+    npm run deploy
+    ```
 
 This will create a bundled version of our React app and push it to a `gh-pages` branch in our remote GitHub repository. 
 
